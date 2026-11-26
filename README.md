@@ -13,7 +13,7 @@ Statická stránka s adventním kalendářem obce. Stačí nahrát na libovolný
 V `okenka.js` přepište texty. Text může obsahovat HTML (odkazy, tučné písmo), prázdný řádek dělá nový odstavec. Obrázek přidáte takto:
 
 ```js
-7: { nadpis: "Rozsvícení stromku", text: "…", obrazek: "img/den7.jpg" },
+7: { nadpis: "Rozsvícení stromku", text: "…", obrazek: "img/den7.jpg", reseni: "Mouchnice 136" },
 ```
 
 ## Chování
