@@ -1,7 +1,7 @@
 // Obsah adventních okének.
 // Každé okénko: nadpis, text (může obsahovat HTML), volitelně obrázek (cesta k souboru, např. "img/den1.jpg")
 // a řešení (reseni: "Mouchnice 203") – zobrazí se dole schované s odkazem na Mapy.cz; jiný dotaz do mapy dá pole mapa.
-// Okénko č. N se odemkne 1. až 24. prosince v daném roce (viz ROK_ADVENTU v index.html).
+// Okénko č. N se odemkne den předem – (N−1). prosince, okénko 1 už 30. listopadu (viz ROK_ADVENTU v index.html).
 // V textu: <br> = nový řádek (verše), prázdný řádek (\n\n) = nový odstavec (sloka).
 
 const OKENKA = {

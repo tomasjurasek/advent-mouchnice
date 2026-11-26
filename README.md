@@ -18,7 +18,7 @@ V `okenka.js` přepište texty. Text může obsahovat HTML (odkazy, tučné pís
 
 ## Chování
 
-- Okénko č. N se odemkne N. prosince (rok nastavíte v `index.html` v konstantě `ROK_ADVENTU`). Zamčené okénko ukáže, kolik dní zbývá.
+- Okénko č. N se odemkne den předem, tj. (N−1). prosince – okénko 1 už 30. listopadu (rok nastavíte v `index.html` v konstantě `ROK_ADVENTU`). Zamčené okénko ukáže, kolik dní zbývá.
 - Dnešní okénko jemně bliká, otevřená okénka dostanou „nálepku“ (pamatuje si to prohlížeč).
 - `index.html?test` odemkne všechna okénka – pro kontrolu obsahu před adventem.
 - `index.html#12` rovnou otevře okénko č. 12 (hodí se pro sdílení na Facebooku apod.).

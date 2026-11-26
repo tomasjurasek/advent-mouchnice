@@ -280,10 +280,12 @@
   const dnesDen =
     dnes.getFullYear() === ROK_ADVENTU && dnes.getMonth() === 11 ? dnes.getDate() : null;
 
+  // Hádanka jde otevřít vždy den dopředu (okénko 1 už 30. listopadu), ať se dá vyluštit předem.
+  const otevreniDne = den => new Date(ROK_ADVENTU, 11, den - 1);
+
   function jeOdemceno(den) {
     if (TEST) return true;
-    const otevreni = new Date(ROK_ADVENTU, 11, den);
-    return dnes >= otevreni;
+    return dnes >= otevreniDne(den);
   }
 
   const KLIC = "mouchnice-advent-" + ROK_ADVENTU;
@@ -337,10 +339,12 @@
 
     if (!jeOdemceno(den)) {
       modalNadpis.textContent = "Ještě ne!";
-      const zbyva = Math.ceil((new Date(ROK_ADVENTU, 11, den) - dnes) / 86400000);
+      const otevreni = otevreniDne(den);
+      const zbyva = Math.ceil((otevreni - dnes) / 86400000);
       modalTelo.innerHTML =
         '<div class="zamek">🔒</div><p style="text-align:center">Toto okénko se otevře ' +
-        den + ". prosince " + ROK_ADVENTU + ".<br>Zbývá " + zbyva + " " +
+        otevreni.toLocaleDateString("cs-CZ", { day: "numeric", month: "long", year: "numeric" }) +
+        ".<br>Zbývá " + zbyva + " " +
         (zbyva === 1 ? "den" : zbyva < 5 ? "dny" : "dní") + ". Vydrž!</p>";
     } else {
       const o = (typeof OKENKA !== "undefined" && OKENKA[den]) || {};
