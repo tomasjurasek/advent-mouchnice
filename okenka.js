@@ -20,7 +20,7 @@ const OKENKA = {
   13: { nadpis: "Třinácté okénko", obrazek: "img/den13.png", text: "Podél potoka pár domků je, tam jdi na dnešní procházku. V předposledním pes Beruška kraluje, v okně uvidíš třináctku.", reseni: "U Potoka, Mouchnice 130", mapa: "Mouchnice 130" },
   14: { nadpis: "Čtrnácté okénko", text: "Stojí na návsi a má dvě garáže,<br>dnes nám 14. adventní okno ukáže.<br>Jak poznáte, že jste ho našli?<br>Na bílých dveřích má červenou mašli.", reseni: "Mouchnice 98" },
   15: { nadpis: "Patnácté okénko", obrazek: "img/den15.png", text: "", reseni: "Mouchnice 71" },
-  16: { nadpis: "Okénko č. 16", text: "Hádanka se připravuje." },
+  16: { nadpis: "Šestnácté okénko", text: "Tam, kde před domem stojí žlutá lavička,<br>tam čeká tě dnešní hvězdička.\n\n<strong>Nápověda:</strong> Hledej na Kaplánkách.", reseni: "Kaplánky, Mouchnice 142", mapa: "Mouchnice 142" },
   17: { nadpis: "Sedmnácté okénko", text: "Do Mezírky dnes se vydej,<br>až na konec ulice.<br>Hvězdičku na kartu přidej,<br>v okně svítí číslice.", reseni: "Mouchnice 156", mapa: "Mouchnice 156" },
   18: { nadpis: "Osmnácté okénko", obrazek: "img/den18.png", text: "", reseni: "Hasička, Mouchnice 180", mapa: "Mouchnice 180" },
   19: { nadpis: "Devatenácté okénko", obrazek: "img/den19.png", text: "", reseni: "Jestřabská ulice, Mouchnice 183", mapa: "Mouchnice 183" },
