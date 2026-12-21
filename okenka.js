@@ -26,7 +26,7 @@ const OKENKA = {
   19: { nadpis: "Devatenácté okénko", obrazek: "img/den19.png", text: "<strong>Nápověda:</strong> Vydej se po Jestřabské po straně levé,<br>ke svítícímu stromečku chodník tě vede.<br>Kdo betlém v okně spatří,<br>bude mít pod čepicí za tři.", reseni: "Jestřabská ulice, Mouchnice 183", mapa: "Mouchnice 183" },
   20: { nadpis: "Dvacáté okénko", text: "Na Kaplánkách v Mouchnicích, číslo najdeš svítící. Ten domek má zelená vrata, bydlí tam holčičky, Domča a Franta.", reseni: "Kaplánky, Mouchnice 125", mapa: "Mouchnice 125" },
   21: { nadpis: "Jednadvacáté okénko", obrazek: "img/den21.png", text: "", reseni: "Mlýn, Mouchnice 25", mapa: "Mouchnice 25" },
-  22: { nadpis: "Okénko č. 22", text: "Hádanka se připravuje.", reseni: "Kouty, Mouchnice 53", mapa: "Mouchnice 53" },
+  22: { nadpis: "Dvaadvacáté okénko", text: "Když od hostince na západ půjdete,<br>minete pět domů a okénko najdete.", reseni: "Kouty, Mouchnice 53", mapa: "Mouchnice 53" },
   23: { nadpis: "Třiadvacáté okénko", obrazek: "img/den23.png", text: "Tam, kde příběhy tiše spí,<br>kde každý z nich svůj svět si sní.<br>Kde spousta hrdinů na jednom místě je,<br>ale nikdo tam skutečně nežije.<br>V kotlíku se tam dnes polévka vaří,<br>snad se to místo nalézt vám zdaří.", reseni: "Knihovna, Mouchnice 7", mapa: "Mouchnice 7" },
   24: { nadpis: "Poslední okénko", text: "Poslední okénko dnes nám zbývá,<br>vezmi si svíčku a vyprav se tam, odkud zvon se ozývá.<br>Betlémské světlo tam na tě čeká,<br>ať klid dnes najde i ten, kdo spěchá.\n\n<strong>Pozor, na Štědrý den svítí okénko už od 10:00 do 12:00.</strong>", reseni: "Kaplička", mapa: "kaple Mouchnice" },
 };
